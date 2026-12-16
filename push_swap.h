@@ -80,7 +80,6 @@ int			ft_stack_build(t_stack *stack, char **numbers);
 
 
 t_strategy	ft_parse_strategy(const char *arg);
-t_strategy	ft_select_strategy(t_strategy requested, double disorder);
 void		ft_sort_stack(t_stack *a, t_stack *b, t_options *sort);
 
 
@@ -88,8 +87,6 @@ t_bench		ft_is_bench_flag(const char *arg);
 
 void		ft_init_stats(t_stats *bench);
 
-void		ft_putsize_fd(size_t size, int fd);
-void		ft_print_counter(char *text, size_t value);
 void		ft_print_stats(t_stats *stats);
 void		ft_print_disorder(double disorder);
 void		ft_print_strategy(t_strategy requested, t_strategy selected);
@@ -114,14 +111,10 @@ void		ft_simple_sort(t_stack *a, t_stack *b);
 void		ft_sort_medium(t_stack *a, t_stack *b);
 void		ft_sort_complex(t_stack *a, t_stack *b);
 
-int			ft_rotation_cost(int position, int size);
-int			ft_pair_cost(int first_pos, int second_pos, int size);
-int			ft_index_position(t_stack *stack, int target);
 int			ft_prefer_second(t_stack *b);
 void		ft_bring_min_top(t_stack *a);
 void		ft_sort_small(t_stack *a, t_stack *b);
 
-void		ft_swap_top(t_stack *stack);
 void		ft_sa(t_stack *a);
 void		ft_sb(t_stack *b);
 void		ft_ss(t_stack *a, t_stack *b);

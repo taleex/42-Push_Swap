@@ -12,7 +12,7 @@
 
 #include "../../push_swap.h"
 
-int	ft_rotation_cost(int position, int size)
+static int	ft_rotation_cost(int position, int size)
 {
 	if (position <= size / 2)
 		return (position);
@@ -20,7 +20,7 @@ int	ft_rotation_cost(int position, int size)
 		return (size - position);
 }
 
-int	ft_pair_cost(int first_pos, int second_pos, int size)
+static int	ft_pair_cost(int first_pos, int second_pos, int size)
 {
 	int	cost;
 	int	new_pos;
@@ -34,7 +34,7 @@ int	ft_pair_cost(int first_pos, int second_pos, int size)
 	return (cost + 2);
 }
 
-int	ft_index_position(t_stack *stack, int target)
+static int	ft_index_position(t_stack *stack, int target)
 {
 	t_node	*node;
 	int		position;
