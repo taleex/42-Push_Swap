@@ -12,7 +12,7 @@
 
 #include "../../push_swap.h"
 
-t_node	*ft_stack_pop_top(t_stack *stack)
+static t_node	*ft_stack_pop_top(t_stack *stack)
 {
 	t_node	*node;
 
@@ -29,7 +29,7 @@ t_node	*ft_stack_pop_top(t_stack *stack)
 	return (node);
 }
 
-void	ft_stack_push_top(t_stack *stack, t_node *node)
+static void	ft_stack_push_top(t_stack *stack, t_node *node)
 {
 	node->prev = NULL;
 	node->next = stack->top;

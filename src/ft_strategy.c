@@ -36,7 +36,7 @@ t_bench	ft_is_bench_flag(const char *arg)
 	return (BENCH_INVALID);
 }
 
-t_strategy	ft_select_strategy(t_strategy requested, double disorder)
+static t_strategy	ft_select_strategy(t_strategy requested, double disorder)
 {
 	if (requested != STRATEGY_ADAPTIVE)
 		return (requested);

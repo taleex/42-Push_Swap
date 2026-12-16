@@ -12,7 +12,7 @@
 
 #include "../../push_swap.h"
 
-void	ft_swap_top(t_stack *stack)
+static void	ft_swap_top(t_stack *stack)
 {
 	t_node	*first;
 	t_node	*second;

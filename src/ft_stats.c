@@ -28,14 +28,14 @@ void	ft_init_stats(t_stats *bench)
 	bench->rrr = 0;
 }
 
-void	ft_putsize_fd(size_t size, int fd)
+static void	ft_putsize_fd(size_t size, int fd)
 {
 	if (size >= 10)
 		ft_putsize_fd(size / 10, fd);
 	ft_putchar_fd((size % 10) + '0', fd);
 }
 
-void	ft_print_counter(char *text, size_t value)
+static void	ft_print_counter(char *text, size_t value)
 {
 	ft_putstr_fd(text, 2);
 	ft_putsize_fd(value, 2);
