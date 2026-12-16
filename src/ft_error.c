@@ -6,20 +6,18 @@
 /*   By: jorgferr <jorgferr@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 15:34:02 by luisdos           #+#    #+#             */
-/*   Updated: 2026/11/25 11:27:22 by jorgferr         ###   ########.fr       */
+/*   Updated: 2026/12/16 13:23:54 by jorgferr         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-//Displays the error message with \n
 void	ft_error_exit(void)
 {
 	ft_putendl_fd("Error", 2);
 	exit(1);
 }
 
-//Checks if it is an int
 int	ft_is_integer_format(const char *str)
 {
 	int	i;
@@ -40,7 +38,6 @@ int	ft_is_integer_format(const char *str)
 	return (1);
 }
 
-//Checks if it fits in an int
 int	ft_is_integer_range(const char *str)
 {
 	long long	number;
@@ -64,7 +61,6 @@ int	ft_is_integer_range(const char *str)
 	return (1);
 }
 
-//check if there are duplicates
 int	ft_has_duplicates(char **numbers)
 {
 	int	i;
