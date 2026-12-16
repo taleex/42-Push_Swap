@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_sort_utils.c                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: username <username@student.42.fr>          +#+  +:+       +#+        */
+/*   By: jorgferr <jorgferr@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 15:49:32 by username          #+#    #+#             */
-/*   Updated: 2026/11/28 15:50:06 by username         ###   ########.fr       */
+/*   Updated: 2026/12/16 13:13:14 by jorgferr         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,4 +32,33 @@ void	ft_index_stack(t_stack *stack)
 		node->index = rank;
 		node = node->next;
 	}
+}
+
+void	ft_bring_min_top(t_stack *a)
+{
+	t_node	*node;
+	t_node	*min;
+	int		i;
+	int		min_pos;
+
+	i = 0;
+	min_pos = 0;
+	node = a->top;
+	min = a->top;
+	while (node)
+	{
+		if (node->value < min->value)
+		{
+			min = node;
+			min_pos = i;
+		}
+		node = node->next;
+		i++;
+	}
+	if (min_pos <= a->size / 2)
+		while (a->top != min)
+			ft_ra(a);
+	else
+		while (a->top != min)
+			ft_rra(a);
 }
